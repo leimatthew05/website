@@ -7,45 +7,40 @@ import Contact from "../components/contacts";
 // Step 2: Define your component
 const IndexPage = () => {
   const images = [
-    [
+      [
       {
-        file: "../../images/life/IMG_5153.jpg",
-        width: 3868,
-        height: 2948,
+        file: "../../images/life/IMG_8559.jpg",
+        width: 2856,
+        height: 2142,
       },
       {
-        file: "../../images/life/IMG_4582.jpg",
-        width: 3868,
-        height: 2948,
+        file: "../../images/life/IMG_8556.jpg",
+        width: 2856,
+        height: 2142,
       },
       {
-        file: "../../images/life/IMG_4584.jpg",
-        width: 3550,
-        height: 3024,
+        file: "../../images/life/IMG_8982.jpg",
+        width: 2268,
+        height: 2142,
       },
     ],
     [
       {
-        file: "../../images/life/IMG_4216.jpg",
-        width: 3477,
-        height: 2739,
+        file: "../../images/life/IMG_8653.jpg",
+        width: 2856 ,
+        height: 2142,
       },
       {
         file: "../../images/life/IMG_4217.jpg",
         width: 3320,
         height: 2193,
       },
-      {
-        file: "../../images/life/IMG_4223.jpg",
-        width: 3386,
-        height: 2749,
-      },
     ],
     [
       {
-        file: "../../images/life/IMG_4308.jpg",
-        width: 3546,
-        height: 2554,
+        file: "../../images/life/IMG_5153.jpg",
+        width: 3868,
+        height: 2948,
       },
       {
         file: "../../images/life/IMG_4309.jpg",

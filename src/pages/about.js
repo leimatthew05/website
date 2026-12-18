@@ -10,21 +10,19 @@ const bio = (
     <p>
       Hi! I'm a 4th year CalArts Character Animation student, and the showrunner of an indie
       series called "Dream Catchers"! I'm interested in storyboarding, animating, directing,
-      and just making my own stuff.
+      and just making cool stuff with cool people.
     </p>
     <Link
       className="link"
       to={
-        "https://docs.google.com/document/d/1VD6JdyE-SBA52g6i_UtTPPggHKcrppe1lGyWUh4qDs4/edit?usp=sharing"
+        "https://drive.google.com/file/d/16vx5Ypwd-A0e9iCWvx9J-YOMdUfDr-mk/view?usp=sharing"
       }
       target="_blank"
     >
       <p>Here's my resume</p>
     </Link>
     <p>
-      During my free time, I like to make short films,
-      music videos, and other nonsense on my YouTube
-      channel.
+      In my free time, I post animated shorts, music videos, and behind-the-scenes vlogs on my YouTube channel!
     </p>
   </div>
 );

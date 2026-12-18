@@ -9,20 +9,16 @@ import { Link } from "gatsby";
 // Step 2: Define your component
 const speakerDecks = [
   {
+    src: "https://speakerdeck.com/player/f44ad33319a447e99447d99d555d8307",
+    image: "index/Pretend.png",
+  },
+  {
     src: "https://speakerdeck.com/player/090681a01ad54b37bb21dad7e2427f37",
-    title: "Butterflies",
+    image: "index/Butterflies.png",
   },
   {
     src: "https://speakerdeck.com/player/622d96bf57fa4aab8d8c85601ef39ef2",
-    title: "The Encounter",
-  },
-  {
-    src: "https://speakerdeck.com/player/b19180719b3e4316a1f12a6ab7a67886",
-    title: "Curse of the Amulet'",
-  },
-  {
-    src: "https://speakerdeck.com/player/d2c7f77b83714fbe9e00ee56fe9dd2a7",
-    title: "Aquarium Fantasy",
+    image: "index/Swimmers.png",
   },
 ];
 
@@ -67,30 +63,48 @@ const Page = () => {
         </div>
         <div className="desktop-only">
           {speakerDecks.map((deck) => (
-            <iframe
-              key={deck.src}
-              className="speakerdeck-iframe"
-              frameBorder="0"
-              src={deck.src}
-              title={deck.title}
-              allowFullScreen={true}
-              style={desktopStyle}
-              data-ratio="1.78343949044586"
-            />
+            <div className="speakerdeck-block" key={deck.src}>
+              <iframe
+                className="speakerdeck-iframe"
+                frameBorder="0"
+                src={deck.src}
+                title={deck.title}
+                allowFullScreen={true}
+                style={{ ...desktopStyle, width: "100%", margin: "0" }}
+                data-ratio="1.78343949044586"
+              />
+              <img
+                className="speakerdeck-image"
+                src={`/images/${deck.image}`}
+                alt=""
+                onError={(event) => {
+                  event.currentTarget.style.visibility = "hidden";
+                }}
+              />
+            </div>
           ))}
         </div>
         <div className="mobile-only">
           {speakerDecks.map((deck) => (
-            <iframe
-              key={deck.src}
-              className="speakerdeck-iframe"
-              frameBorder="0"
-              src={deck.src}
-              title={deck.title}
-              allowFullScreen={true}
-              style={mobileStyle}
-              data-ratio="1.78343949044586"
-            />
+            <div className="speakerdeck-block" key={deck.src}>
+              <iframe
+                className="speakerdeck-iframe"
+                frameBorder="0"
+                src={deck.src}
+                title={deck.title}
+                allowFullScreen={true}
+                style={mobileStyle}
+                data-ratio="1.78343949044586"
+              />
+              <img
+                className="speakerdeck-image"
+                src={`/images/${deck.image}`}
+                alt=""
+                onError={(event) => {
+                  event.currentTarget.style.visibility = "hidden";
+                }}
+              />
+            </div>
           ))}
         </div>
         <Contacts />

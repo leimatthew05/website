@@ -64,6 +64,19 @@ body {
   display: block;
 }
 
+.speakerdeck-block {
+  width: 60%;
+  margin: 0 auto 36px;
+}
+
+.speakerdeck-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 7 / 6;
+  margin-top: 10px;
+  object-fit: contain;
+}
+
 .layout {
   font-family: "VT323", monospace;
 }

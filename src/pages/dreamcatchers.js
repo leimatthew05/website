@@ -119,20 +119,16 @@ const DreamCatchers = () => {
                 </h2>
                 <div style={{ color: "var(--paragraph)"}}>
                   <p>
-                  The indie animated show of your DREAMS! Created by a team of CalArts Students (and various friends from other schools).
-                  </p>
-                  <p>
-                  Dream Catchers is a surreal series that follows Star and TV, who are tasked with the
+                  Dream Catchers is an animated series that follows Star and TV, who are tasked with the
                   job of traveling through people’s dreams to help them with their troubles. Join them,
                   as they learn new things, solve problems, and make new ones!
                   </p>
                   <p>
-                  We've finished making Season 1, and are currently developing Season 2! We hope to
-                  get more eyes on this series while we continue doing what we love.
+                  We've finished making 6 episodes for Season 1, and are currently developing 7 more for Season 2 (set to release mid-2027)!
                   </p>
                   <p>
                     <Link className="link" to= {"https://thedreamcatchersshow-shop.fourthwall.com"} target="_blank">
-                    Check out our website!
+                    Check out our merch store!
                     </Link>
                   </p>
                 </div>
@@ -141,17 +137,12 @@ const DreamCatchers = () => {
                 </h2>
                 <div style={{ color: "var(--paragraph)"}}>
                   <p>
-                  I'm a co-creator, showrunner, animator, and voice actor!
+                  I'm a showrunner, producer, animator, and voice actor!
                   </p>
                   <p>
-                  It started as a small side project between my friend, Val Yu, and I that we'd work on during our free time at CalArts.
-                  After bringing more friends onboard, the show quickly became the biggest project I've ever started!
-                  I've taken this unique opportunity to try many hats including writing, storyboarding, production management,
-                  modeling/rigging, social media management, and more.
-                  </p>
-                  <p>
-                  During episodes 1-4, I was the sole animator on the project. Thankfully, I've gotten to
-                  recruite and train a team of animators to animate on episodes 5 and onward.
+                  My friend, Val Yu, and I started this show in our first year at CalArts, and it grew from a couple of friends
+                  to a team of over 50 people from across the world! This expanded my role from production to recruiting and managing teams of
+                  artists, animators, musicians, voice actors, and more.
                   </p>
                 </div>
 
@@ -201,9 +192,8 @@ const DreamCatchers = () => {
                 </h2>
                 <div style={{ color: "var(--paragraph)"}}>
                   <p>
-                  After onboarding new aniamtors, I needed to step up from sole animator to animation director.
-                  I created an OFFICIAL GUIDE to the show's animation style and pipeline to help train our team
-                  of animators, regardless of their experience level with Blender or 3D animation.
+                  After onboarding new aniamtors, I created an OFFICIAL GUIDE to the show's animation style and pipeline
+                  to help train new animators, regardless proficiency with any 3D software.
                   </p>
                   <p>
                     <Link className="link" to= {"https://docs.google.com/document/d/1VjG8_D_HVb4heKUQF1iC7U3Er-F6HTcNysCfp-zmIU4/edit?usp=sharing"} target="_blank">
