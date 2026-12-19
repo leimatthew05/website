@@ -3,15 +3,7 @@
     <!-- Show Bible Intro -->
     <section class="sketch-section">
       <div class="sketch-card">
-        <div
-          style="
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 28px;
-            align-items: start;
-            margin-bottom: 24px;
-          "
-        >
+        <div class="dc-intro-grid">
           <div>
             <h3>ABOUT THE SHOW</h3>
             <p>
@@ -24,50 +16,45 @@
               We've finished making 6 episodes for Season 1, and are currently
               developing 7 more for Season 2 (set to release mid-2027)!
             </p>
+
+            <h3 style="margin-top: 24px">MY ROLE</h3>
+            <p>I'm a showrunner, producer, animator, and voice actor!</p>
+            <p style="margin-bottom: 0">
+              My friend, Val Yu, and I started this show in our first year at
+              CalArts, and it grew from a couple of friends to a team of over 50
+              people from across the world! This expanded my role from
+              production to recruiting and managing teams of artists, animators,
+              musicians, voice actors, and more.
+            </p>
+
+            <h3 style="margin-top: 24px">ANIMATION DIRECTOR</h3>
+            <p style="margin-bottom: 0">
+              After onboarding new animators, I created an OFFICIAL GUIDE to the
+              show's animation style and pipeline to help train new animators,
+              regardless of proficiency with any 3D software.
+            </p>
+
+            <div style="margin-top: 24px">
+              <a
+                class="brut-btn"
+                style="margin-bottom: 0"
+                href="https://docs.google.com/document/d/1VjG8_D_HVb4heKUQF1iC7U3Er-F6HTcNysCfp-zmIU4/edit?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                THE OFFICIAL ANIMATION GUIDE ↗
+              </a>
+            </div>
           </div>
-          <div
-            style="
-              border: 2.5px solid var(--ink);
-              border-radius: 12px;
-              overflow: hidden;
-              box-shadow: 5px 5px 0 var(--ink);
-            "
-          >
-            <img
-              src="/images/dreamcatchers-banner.jpg"
-              alt="Dream Catchers Banner"
-              style="display: block; width: 100%"
+
+          <div class="dc-poster-frame">
+            <ModalImage
+              small="/images/dreamcatchers-banner.jpg"
+              large="/images/dreamcatchers-banner.jpg"
+              caption="Dream Catchers"
+              width="100%"
             />
           </div>
-        </div>
-
-        <h3 style="margin-top: 24px">MY ROLE</h3>
-        <p>I'm a showrunner, producer, animator, and voice actor!</p>
-        <p style="margin-bottom: 0">
-          My friend, Val Yu, and I started this show in our first year at
-          CalArts, and it grew from a couple of friends to a team of over 50
-          people from across the world! This expanded my role from production to
-          recruiting and managing teams of artists, animators, musicians, voice
-          actors, and more.
-        </p>
-
-        <h3 style="margin-top: 24px">ANIMATION DIRECTOR</h3>
-        <p style="margin-bottom: 0">
-          After onboarding new animators, I created an OFFICIAL GUIDE to the
-          show's animation style and pipeline to help train new animators,
-          regardless of proficiency with any 3D software.
-        </p>
-
-        <div style="margin-top: 24px">
-          <a
-            class="brut-btn"
-            style="margin-bottom: 0"
-            href="https://docs.google.com/document/d/1VjG8_D_HVb4heKUQF1iC7U3Er-F6HTcNysCfp-zmIU4/edit?usp=sharing"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            THE OFFICIAL ANIMATION GUIDE ↗
-          </a>
         </div>
       </div>
     </section>
@@ -92,7 +79,10 @@
             />
             <span class="tape-play">▶ PLAY</span>
           </div>
-          <div class="tape-label">{{ ep.title }}</div>
+          <div class="tape-label">
+            <span>{{ ep.title }}</span>
+            <span class="tape-duration">{{ ep.duration }}</span>
+          </div>
         </div>
       </div>
     </section>
@@ -205,6 +195,7 @@ import Layout from "../components/Layout.vue";
 import Gallery from "../components/Gallery.vue";
 import VideoModal from "../components/VideoModal.vue";
 import DeckModal from "../components/DeckModal.vue";
+import ModalImage from "../lightbox-components/ModalImage.vue";
 
 const deckOpen = ref(false);
 
@@ -221,12 +212,12 @@ function closeVideo() {
 }
 
 const episodes = [
-  { id: "gwp1oQai7vM", embed: "gwp1oQai7vM?si=ObvZt7VkNhPEF3PC", title: "Episode 1" },
-  { id: "dyC-9eoKR2k", embed: "dyC-9eoKR2k?si=J3X-rEOQJmFSQUeK", title: "Episode 2" },
-  { id: "XPgLdkUIoj0", embed: "XPgLdkUIoj0?si=ztdV78xQtPU78jps", title: "Episode 3" },
-  { id: "oBBig20jLJs", embed: "oBBig20jLJs?si=feckcqHFHDGBLeRg", title: "Episode 4" },
-  { id: "MBjFq2p95QY", embed: "MBjFq2p95QY?si=vj4TRSyvcGYDsaON", title: "Episode 5" },
-  { id: "nhWmHGEhzcU", embed: "nhWmHGEhzcU?si=_8jeBsfJspHGl2nB", title: "Episode 6" },
+  { id: "gwp1oQai7vM", embed: "gwp1oQai7vM?si=ObvZt7VkNhPEF3PC", title: "Episode 1", duration: "9:47" },
+  { id: "dyC-9eoKR2k", embed: "dyC-9eoKR2k?si=J3X-rEOQJmFSQUeK", title: "Episode 2", duration: "6:44" },
+  { id: "XPgLdkUIoj0", embed: "XPgLdkUIoj0?si=ztdV78xQtPU78jps", title: "Episode 3", duration: "6:30" },
+  { id: "oBBig20jLJs", embed: "oBBig20jLJs?si=feckcqHFHDGBLeRg", title: "Episode 4", duration: "11:12" },
+  { id: "MBjFq2p95QY", embed: "MBjFq2p95QY?si=vj4TRSyvcGYDsaON", title: "Episode 5", duration: "18:52" },
+  { id: "nhWmHGEhzcU", embed: "nhWmHGEhzcU?si=_8jeBsfJspHGl2nB", title: "Episode 6", duration: "6:54" },
 ];
 
 const images = [

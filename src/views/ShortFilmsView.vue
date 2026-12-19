@@ -20,7 +20,10 @@
             />
             <span class="tape-play">▶ PLAY</span>
           </div>
-          <div class="tape-label">{{ film.title }}</div>
+          <div class="tape-label">
+            <span>{{ film.title }}</span>
+            <span class="tape-duration">{{ film.duration }}</span>
+          </div>
         </div>
       </div>
     </section>
@@ -54,17 +57,17 @@ function closeVideo() {
 }
 
 const films = [
-  { id: "8wnvC6bMvS4", title: "The Oceanarium" },
-  { id: "NhBPC8zdZbQ", title: "Normal Glasses" },
-  { id: "xsVgXBbzDNg", title: "All Fish Go To Heaven" },
-  { id: "IZFuBIg1mzc", title: "When The Skies Are Blue" },
-  { id: "YvcD7x-NSN4", title: "Slug in Bell Pepper" },
-  { id: "0UWd_K2k3mg", title: "Love Me Not" },
-  { id: "nuKLxaHLWyQ", title: "dead bird." },
-  { id: "8HUbtIjpKSo", title: "Butterflies" },
-  { id: "LYOUUNgSQNE", title: "GIMME YOUR SNAILS!" },
-  { id: "TH1-jFQ2_jY", title: "Kinda Smells Like Shit" },
-  { id: "Ja5cjynxNAg", title: "A Nostalgic Summer Day" },
-  { id: "G9MrWnCpNFs", title: "The Life Of The Party" },
+  { id: "8wnvC6bMvS4", title: "The Oceanarium", duration: "4:00" },
+  { id: "NhBPC8zdZbQ", title: "Normal Glasses", duration: "4:00" },
+  { id: "xsVgXBbzDNg", title: "All Fish Go To Heaven", duration: "3:19" },
+  { id: "IZFuBIg1mzc", title: "When The Skies Are Blue", duration: "2:30" },
+  { id: "YvcD7x-NSN4", title: "Slug in Bell Pepper", duration: "1:23" },
+  { id: "0UWd_K2k3mg", title: "Love Me Not", duration: "0:55" },
+  { id: "nuKLxaHLWyQ", title: "dead bird.", duration: "1:30" },
+  { id: "8HUbtIjpKSo", title: "Butterflies", duration: "2:44" },
+  { id: "LYOUUNgSQNE", title: "GIMME YOUR SNAILS!", duration: "0:40" },
+  { id: "TH1-jFQ2_jY", title: "Kinda Smells Like Shit", duration: "4:44" },
+  { id: "Ja5cjynxNAg", title: "A Nostalgic Summer Day", duration: "2:50" },
+  { id: "G9MrWnCpNFs", title: "The Life Of The Party", duration: "2:17" },
 ];
 </script>

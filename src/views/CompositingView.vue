@@ -16,7 +16,10 @@
             />
             <span class="tape-play">▶ PLAY</span>
           </div>
-          <div class="tape-label">Compositing {{ i + 1 }}</div>
+          <div class="tape-label">
+            <span>Compositing {{ i + 1 }}</span>
+            <span class="tape-duration">{{ item.duration }}</span>
+          </div>
         </div>
       </div>
     </section>
@@ -48,8 +51,8 @@ function closeVideo() {
 }
 
 const items = [
-  { id: "oMDtgr6kqUY", embed: "oMDtgr6kqUY?si=DF07PeSuXQ8EqDn3", title: "Compositing 1" },
-  { id: "JbzJROmevvA", embed: "JbzJROmevvA?si=DRV8ZsqVlK7JrgkM", title: "Compositing 2" },
-  { id: "ajJi2HEmfC0", embed: "ajJi2HEmfC0?si=UEYtn5mSOcigRoGT", title: "Compositing 3" },
+  { id: "oMDtgr6kqUY", embed: "oMDtgr6kqUY?si=DF07PeSuXQ8EqDn3", title: "Compositing 1", duration: "1:12" },
+  { id: "JbzJROmevvA", embed: "JbzJROmevvA?si=DRV8ZsqVlK7JrgkM", title: "Compositing 2", duration: "4:17" },
+  { id: "ajJi2HEmfC0", embed: "ajJi2HEmfC0?si=UEYtn5mSOcigRoGT", title: "Compositing 3", duration: "4:30" },
 ];
 </script>

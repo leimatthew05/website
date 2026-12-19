@@ -50,7 +50,7 @@
         >
           <div class="board-card-header">
             <div class="board-card-title">
-              #{{ deck.num }} · {{ deck.title }}
+              {{ deck.title }}
             </div>
             <button
               type="button"
@@ -107,7 +107,7 @@ const activeDeck = reactive({ src: "", title: "" });
 
 function openDeck(deck) {
   activeDeck.src = deck.src;
-  activeDeck.title = `#${deck.num} · ${deck.title}`;
+  activeDeck.title = deck.title;
 }
 
 function closeDeck() {

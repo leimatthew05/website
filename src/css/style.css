@@ -481,6 +481,8 @@ img {
   border-radius: 14px;
   overflow: hidden;
   cursor: pointer;
+  display: flex;
+  flex-direction: column;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
@@ -523,12 +525,56 @@ img {
   box-shadow: 2px 2px 0 var(--ink);
 }
 
+.tape-duration {
+  font-family: "VT323", monospace;
+  font-size: 20px;
+  line-height: 1.1;
+  background: var(--mint);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  padding: 1px 8px;
+  border-radius: 6px;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.dc-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 370px);
+  gap: 32px;
+  align-items: center;
+}
+
+.dc-poster-frame {
+  border: 2.5px solid var(--ink);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 6px 6px 0 var(--ink);
+  background: #fff;
+}
+
+.dc-poster-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.about-contacts .social-bar {
+  margin-top: 0;
+}
+
 .tape-label {
   padding: 10px 14px;
   font-family: "VT323", monospace;
   font-size: 25px;
   line-height: 1.1;
   color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex: 1;
 }
 
 /* Pinned Sketchbook Gallery Cards */

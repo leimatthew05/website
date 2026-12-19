@@ -1,6 +1,6 @@
 <template>
   <Layout page-title="ABOUT">
-    <section class="hero-card" style="margin-bottom: 52px">
+    <section class="hero-card" style="margin-bottom: 36px">
       <div class="polaroid" style="transform: rotate(-1.5deg)">
         <img src="/images/picture.png" alt="Matthew Lei" />
         <div class="polaroid-cap">@lei_doodles · CalArts Character Animation</div>
@@ -30,8 +30,10 @@
       </div>
     </section>
 
+    <Contacts class="about-contacts" />
+
     <!-- Experience Section from Resume -->
-    <section class="sketch-section">
+    <section class="sketch-section" style="margin-top: 48px">
       <div class="sec-bar">
         <h2>EXPERIENCE</h2>
         <a
@@ -66,8 +68,6 @@
         </article>
       </div>
     </section>
-
-    <Contacts />
   </Layout>
 </template>
 

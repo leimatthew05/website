@@ -12,9 +12,19 @@
   }
 
   .hero-card,
-  .board-card {
+  .board-card,
+  .dc-intro-grid {
     grid-template-columns: 1fr;
     padding: 24px;
+  }
+
+  .dc-intro-grid {
+    padding: 0;
+  }
+
+  .dc-poster-frame {
+    max-width: 360px;
+    margin: 0 auto;
   }
 
   .polaroid {
