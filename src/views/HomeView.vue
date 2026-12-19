@@ -1,0 +1,106 @@
+<template>
+  <Layout :hide-header="true">
+    <!-- Mint Sketchbook Hero Card -->
+    <section class="hero-card">
+      <div>
+        <div class="sticker">CALARTS CHARACTER ANIMATION · 4TH YEAR</div>
+        <h1 class="hero-title">MATTHEW LEI</h1>
+        <p class="hero-copy">
+          Hi! I'm a 4th year CalArts Character Animation student, and the
+          showrunner of an indie series called "Dream Catchers"! I'm interested
+          in storyboarding, animating, directing, and just making cool stuff
+          with cool people.
+        </p>
+        <div>
+          <a href="#storyboards" class="brut-btn">STORYBOARDS ↓</a>
+          <RouterLink to="/lifedrawing" class="brut-btn alt">
+            LIFE DRAWINGS ★
+          </RouterLink>
+          <a
+            href="https://drive.google.com/file/d/16vx5Ypwd-A0e9iCWvx9J-YOMdUfDr-mk/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="brut-btn yellow"
+          >
+            RESUME ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="polaroid">
+        <img src="/images/picture.png" alt="Matthew Lei" />
+        <div class="polaroid-cap">@lei_doodles · let's make cool stuff!</div>
+      </div>
+    </section>
+
+    <!-- Storyboard Decks -->
+    <section id="storyboards" class="sketch-section">
+      <div class="sec-bar">
+        <h2>STORY <span class="sec-tag">3 DECKS</span></h2>
+      </div>
+
+      <div class="board-stack">
+        <div
+          v-for="deck in speakerDecks"
+          :key="deck.src"
+          class="board-card"
+        >
+          <div>
+            <div class="board-card-title">
+              #{{ deck.num }} · {{ deck.title }}
+            </div>
+            <div class="board-frame">
+              <iframe
+                class="speakerdeck-iframe"
+                frameborder="0"
+                :src="deck.src"
+                :title="deck.title"
+                allowfullscreen
+                data-ratio="1.78343949044586"
+              />
+            </div>
+          </div>
+
+          <div class="board-art">
+            <ModalImage
+              :small="`/images/${deck.image}`"
+              :large="`/images/${deck.image}`"
+              :caption="deck.title"
+              width="100%"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <Contacts />
+  </Layout>
+</template>
+
+<script setup>
+import { RouterLink } from "vue-router";
+import Layout from "../components/Layout.vue";
+import Contacts from "../components/Contacts.vue";
+import ModalImage from "../lightbox-components/ModalImage.vue";
+
+const speakerDecks = [
+  {
+    num: "01",
+    title: "PRETEND",
+    src: "https://speakerdeck.com/player/f44ad33319a447e99447d99d555d8307",
+    image: "index/Pretend.png",
+  },
+  {
+    num: "02",
+    title: "BUTTERFLIES",
+    src: "https://speakerdeck.com/player/090681a01ad54b37bb21dad7e2427f37",
+    image: "index/Butterflies.png",
+  },
+  {
+    num: "03",
+    title: "SWIMMERS",
+    src: "https://speakerdeck.com/player/622d96bf57fa4aab8d8c85601ef39ef2",
+    image: "index/Swimmers.png",
+  },
+];
+</script>
