@@ -155,6 +155,13 @@ if (meta.avatar) {
   }
 }
 
+let snailDataUri = "";
+const snailFull = path.join(rootDir, "public", "images", "snail.png");
+if (fs.existsSync(snailFull)) {
+  const b64 = fs.readFileSync(snailFull).toString("base64");
+  snailDataUri = `data:image/png;base64,${b64}`;
+}
+
 const htmlDoc = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -183,12 +190,11 @@ const htmlDoc = `<!DOCTYPE html>
       ${markdownToHtml(sideMd, { wrapSidebarSections: true })}
       <div class="side-footer">
         <span>★ matthewlei.com</span>
-        <svg width="24" height="15" viewBox="0 0 60 40" fill="none" aria-hidden="true">
-          <path d="M10 32 C12 24, 42 24, 48 30 C52 34, 46 36, 10 36 Z" fill="#fff275" stroke="#003038" stroke-width="3.2"/>
-          <circle cx="24" cy="20" r="12" fill="#00a5be" stroke="#003038" stroke-width="3.2"/>
-          <path d="M24 20 C24 16, 29 16, 29 20 C29 24, 20 25, 20 19" stroke="#e5ffde" stroke-width="2.4" stroke-linecap="round"/>
-          <path d="M46 26 L51 15 M42 25 L44 14" stroke="#003038" stroke-width="2.8" stroke-linecap="round"/>
-        </svg>
+        ${
+          snailDataUri
+            ? `<img src="${snailDataUri}" alt="Snail" style="height: 20px; width: auto; display: block;" />`
+            : ""
+        }
       </div>
     </aside>
   </div>

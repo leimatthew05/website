@@ -8,7 +8,7 @@
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 28px;
-            align-items: center;
+            align-items: start;
             margin-bottom: 24px;
           "
         >
@@ -20,7 +20,7 @@
               help them with their troubles. Join them, as they learn new
               things, solve problems, and make new ones!
             </p>
-            <p>
+            <p style="margin-bottom: 0">
               We've finished making 6 episodes for Season 1, and are currently
               developing 7 more for Season 2 (set to release mid-2027)!
             </p>
@@ -41,9 +41,9 @@
           </div>
         </div>
 
-        <h3>MY ROLE</h3>
+        <h3 style="margin-top: 24px">MY ROLE</h3>
         <p>I'm a showrunner, producer, animator, and voice actor!</p>
-        <p>
+        <p style="margin-bottom: 0">
           My friend, Val Yu, and I started this show in our first year at
           CalArts, and it grew from a couple of friends to a team of over 50
           people from across the world! This expanded my role from production to
@@ -51,24 +51,17 @@
           actors, and more.
         </p>
 
-        <h3 style="margin-top: 20px">ANIMATION DIRECTOR</h3>
-        <p>
+        <h3 style="margin-top: 24px">ANIMATION DIRECTOR</h3>
+        <p style="margin-bottom: 0">
           After onboarding new animators, I created an OFFICIAL GUIDE to the
           show's animation style and pipeline to help train new animators,
           regardless of proficiency with any 3D software.
         </p>
 
-        <div style="margin-top: 20px">
+        <div style="margin-top: 24px">
           <a
             class="brut-btn"
-            href="https://thedreamcatchersshow-shop.fourthwall.com"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            MERCH STORE ↗
-          </a>
-          <a
-            class="brut-btn alt"
+            style="margin-bottom: 0"
             href="https://docs.google.com/document/d/1VjG8_D_HVb4heKUQF1iC7U3Er-F6HTcNysCfp-zmIU4/edit?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
@@ -107,7 +100,7 @@
     <!-- Storyboards Deck -->
     <section class="sketch-section">
       <div class="sec-bar">
-        <h2>STORYBOARDS <span class="sec-tag">DECK</span></h2>
+        <h2>STORYBOARDS <span class="sec-tag">1 DECK</span></h2>
         <button
           type="button"
           class="brut-btn yellow"
@@ -134,7 +127,7 @@
     <!-- Visual Development Gallery -->
     <section class="sketch-section">
       <div class="sec-bar">
-        <h2>VISUAL DEVELOPMENT <span class="sec-tag">9 PLATES</span></h2>
+        <h2>VISUAL DEVELOPMENT <span class="sec-tag">9 PIECES</span></h2>
       </div>
       <Gallery :images="images" :columns="3" />
     </section>
@@ -151,12 +144,12 @@
         FOLLOW THE SHOW!
       </span>
       <a
-        class="brut-btn alt"
-        href="mailto:thedreamcatchersshow@gmail.com"
+        class="brut-btn yellow"
+        href="https://thedreamcatchersshow-shop.fourthwall.com"
         target="_blank"
         rel="noopener noreferrer"
       >
-        EMAIL ↗
+        MERCH STORE ↗
       </a>
       <a
         class="brut-btn"
@@ -175,12 +168,20 @@
         INSTAGRAM ↗
       </a>
       <a
-        class="brut-btn yellow"
+        class="brut-btn alt"
         href="https://www.tiktok.com/@thedreamcatchersshow"
         target="_blank"
         rel="noopener noreferrer"
       >
         TIKTOK ↗
+      </a>
+      <a
+        class="brut-btn alt"
+        href="mailto:thedreamcatchersshow@gmail.com"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        EMAIL ↗
       </a>
     </div>
 

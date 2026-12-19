@@ -6,10 +6,9 @@
         <div class="sticker">CALARTS CHARACTER ANIMATION · 4TH YEAR</div>
         <h1 class="hero-title">MATTHEW LEI</h1>
         <p class="hero-copy">
-          Hi! I'm a 4th year CalArts Character Animation student, and the
-          showrunner of an indie series called "Dream Catchers"! I'm interested
-          in storyboarding, animating, directing, and just making cool stuff
-          with cool people.
+          I'm a 4th-year CalArts Character Animation student, and the showrunner
+          of an indie series called "Dream Catchers"! I'm interested in
+          storyboarding, animating, directing, and independent filmmaking.
         </p>
         <div>
           <a href="#storyboards" class="brut-btn">STORYBOARDS ↓</a>
@@ -115,7 +114,7 @@ function closeDeck() {
 const speakerDecks = [
   {
     num: "01",
-    title: "PRETEND",
+    title: "PRINCESSES",
     src: "https://speakerdeck.com/player/f44ad33319a447e99447d99d555d8307",
     image: "index/Pretend.png",
   },

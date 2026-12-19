@@ -12,7 +12,7 @@
         RESUME ↗
       </a>
       <a
-        class="brut-btn alt"
+        class="brut-btn yellow"
         href="mailto:mlei@students.calarts.edu"
         target="_blank"
         rel="noopener noreferrer"

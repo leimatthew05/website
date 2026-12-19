@@ -7,36 +7,11 @@
         :style="{ width: scrollPct + '%' }"
       ></div>
       <div class="snail-walker" @click="cycleQuote">
-        <svg width="30" height="19" viewBox="0 0 60 40" fill="none" aria-hidden="true">
-          <path
-            d="M10 32 C12 24, 42 24, 48 30 C52 34, 46 36, 10 36 Z"
-            fill="#fff275"
-            stroke="#003038"
-            stroke-width="3.2"
-          />
-          <circle
-            cx="24"
-            cy="20"
-            r="12"
-            fill="#00a5be"
-            stroke="#003038"
-            stroke-width="3.2"
-          />
-          <path
-            d="M24 20 C24 16, 29 16, 29 20 C29 24, 20 25, 20 19 C20 14, 28 12, 31 16"
-            stroke="#e5ffde"
-            stroke-width="2.4"
-            stroke-linecap="round"
-          />
-          <path
-            d="M46 26 L51 15 M42 25 L44 14"
-            stroke="#003038"
-            stroke-width="2.8"
-            stroke-linecap="round"
-          />
-          <circle cx="51" cy="14" r="3" fill="#fff" stroke="#003038" stroke-width="2" />
-          <circle cx="44" cy="13" r="3" fill="#fff" stroke="#003038" stroke-width="2" />
-        </svg>
+        <img
+          src="/images/snail.png"
+          alt="Snail"
+          class="snail-icon"
+        />
         <span class="snail-pill">{{ currentQuote }}</span>
       </div>
     </div>
@@ -58,9 +33,9 @@ import { computed, onBeforeUnmount, onMounted, ref } from "vue";
 
 const quotes = [
   "GIMME YOUR SNAILS!",
-  "still crawling...",
-  "calarts 4th yr · dream catchers!",
   "click any drawing to zoom!",
+  "my socials lurk down below...",
+  "hey! that tickles!",
 ];
 
 const quoteIndex = ref(0);

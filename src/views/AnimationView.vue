@@ -54,7 +54,7 @@ function closeVideo() {
 }
 
 const reels = [
-  { id: "S7ZNqNpDPXk", embed: "S7ZNqNpDPXk?si=EQIMROVkJVR8E29R", title: "Animation Reel I" },
-  { id: "q80Uv_p8u2I", embed: "q80Uv_p8u2I?si=2elumxVcXuObQmsT", title: "Animation Reel II" },
+  { id: "S7ZNqNpDPXk", embed: "S7ZNqNpDPXk?si=EQIMROVkJVR8E29R", title: "2026 Animation Reel" },
+  { id: "q80Uv_p8u2I", embed: "q80Uv_p8u2I?si=2elumxVcXuObQmsT", title: "2024 Animation Reel" },
 ];
 </script>

@@ -37,7 +37,7 @@
         "
       >
         <a
-          class="brut-btn alt"
+          class="brut-btn yellow"
           style="margin: 0; font-size: 22px"
           href="mailto:mlei@students.calarts.edu"
           target="_blank"

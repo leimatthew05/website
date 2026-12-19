@@ -91,7 +91,7 @@ National Gold Medal, Film/Animation · 2023
 Best Concept Award · 2023
 
 **Hot Topic Laika T-Shirt Fanart Contest**
-Winner · 2023
+2023
 
 **Doodle 4 Google**
 Three-Time State Winner for Oregon (2013, 2016, 2022)
