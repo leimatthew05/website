@@ -20,6 +20,7 @@
       :hide-zoom="hideZoom"
       :show-rotate="showRotate"
       :image-background-color="imageBackgroundColor"
+      :img-filter="imgFilter"
       @close="toggleModal"
     />
   </span>
@@ -42,6 +43,7 @@ const props = defineProps({
   hideZoom: { type: Boolean, default: false },
   showRotate: { type: Boolean, default: false },
   imageBackgroundColor: { type: String, default: "black" },
+  imgFilter: { type: String, default: undefined },
   height: { type: String, default: undefined },
   width: { type: String, default: undefined },
 });
@@ -53,6 +55,7 @@ const thumbnailStyle = computed(() => ({
   width: props.width,
   maxWidth: "100%",
   maxHeight: props.height,
+  filter: props.imgFilter,
   padding: 0,
 }));
 

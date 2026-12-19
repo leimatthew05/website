@@ -6,6 +6,7 @@
         :large="item.large_file"
         :caption="item.caption"
         :subcaption="item.subcaption"
+        :img-filter="item.filter"
         width="100%"
       />
     </div>

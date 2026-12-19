@@ -554,6 +554,7 @@ img {
   border: 1.5px solid var(--ink);
   border-radius: 6px;
   display: block;
+  dynamic-range-limit: standard;
 }
 
 /* Show Bible / Info Box */
@@ -813,7 +814,8 @@ img {
 .snail-walker {
   position: absolute;
   top: 50%;
-  left: 0;
+  left: -280px;
+  transform: translateY(-50%);
   display: inline-flex;
   align-items: center;
   gap: 7px;
@@ -829,12 +831,10 @@ img {
 
 @keyframes snailCruise {
   0% {
-    left: 0;
-    transform: translate(-105%, -50%);
+    left: -280px;
   }
   100% {
-    left: 100%;
-    transform: translate(10px, -50%);
+    left: calc(100% + 16px);
   }
 }
 
