@@ -54,13 +54,13 @@ function closeVideo() {
 }
 
 const films = [
-  { id: "8wnvC6bMvS4", title: "BFA3 Film" },
+  { id: "8wnvC6bMvS4", title: "The Oceanarium" },
   { id: "NhBPC8zdZbQ", title: "Normal Glasses" },
   { id: "xsVgXBbzDNg", title: "All Fish Go To Heaven" },
-  { id: "IZFuBIg1mzc", title: "BFA2 Film" },
+  { id: "IZFuBIg1mzc", title: "When The Skies Are Blue" },
   { id: "YvcD7x-NSN4", title: "Slug in Bell Pepper" },
   { id: "0UWd_K2k3mg", title: "Love Me Not" },
-  { id: "nuKLxaHLWyQ", title: "BFA1 Film" },
+  { id: "nuKLxaHLWyQ", title: "dead bird." },
   { id: "8HUbtIjpKSo", title: "Butterflies" },
   { id: "LYOUUNgSQNE", title: "GIMME YOUR SNAILS!" },
   { id: "TH1-jFQ2_jY", title: "Kinda Smells Like Shit" },

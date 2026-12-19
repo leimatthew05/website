@@ -26,10 +26,14 @@
         </div>
       </div>
 
-      <div class="polaroid">
+      <RouterLink
+        to="/about/"
+        class="polaroid polaroid-link"
+        aria-label="Go to About page"
+      >
         <img src="/images/picture.png" alt="Matthew Lei" />
         <div class="polaroid-cap">@lei_doodles · let's make cool stuff!</div>
-      </div>
+      </RouterLink>
     </section>
 
     <!-- Storyboard Decks -->

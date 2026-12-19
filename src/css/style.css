@@ -271,13 +271,18 @@ img {
 }
 
 .polaroid {
+  display: block;
   background: #fff;
   border: 2.5px solid var(--ink);
   box-shadow: 6px 6px 0 var(--teal);
   padding: 12px 12px 22px;
   border-radius: 12px;
   transform: rotate(2deg);
-  transition: transform 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.polaroid-link {
+  cursor: pointer;
 }
 
 .polaroid:hover {
@@ -808,7 +813,7 @@ img {
 .snail-walker {
   position: absolute;
   top: 50%;
-  transform: translateY(-50%);
+  left: 0;
   display: inline-flex;
   align-items: center;
   gap: 7px;
@@ -824,13 +829,12 @@ img {
 
 @keyframes snailCruise {
   0% {
-    left: 2%;
-  }
-  92% {
-    left: calc(100% - 210px);
+    left: 0;
+    transform: translate(-105%, -50%);
   }
   100% {
-    left: calc(100% + 10px);
+    left: 100%;
+    transform: translate(10px, -50%);
   }
 }
 
