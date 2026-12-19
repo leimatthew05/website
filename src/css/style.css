@@ -542,11 +542,25 @@ img {
 .dc-intro-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(260px, 370px);
-  gap: 32px;
-  align-items: center;
+  column-gap: 32px;
+  row-gap: 24px;
+  align-items: start;
+}
+
+.dc-about {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.dc-role-block {
+  grid-column: 1;
+  grid-row: 2;
 }
 
 .dc-poster-frame {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: center;
   border: 2.5px solid var(--ink);
   border-radius: 14px;
   overflow: hidden;

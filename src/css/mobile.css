@@ -19,11 +19,20 @@
   }
 
   .dc-intro-grid {
+    grid-template-columns: 1fr;
     padding: 0;
+  }
+
+  .dc-about,
+  .dc-role-block,
+  .dc-poster-frame {
+    grid-column: auto;
+    grid-row: auto;
   }
 
   .dc-poster-frame {
     max-width: 360px;
+    width: 100%;
     margin: 0 auto;
   }
 

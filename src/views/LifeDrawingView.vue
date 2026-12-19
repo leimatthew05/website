@@ -2,7 +2,7 @@
   <Layout page-title="LIFE DRAWING">
     <section class="sketch-section">
       <div class="sec-bar">
-        <h2>LIFE DRAWINGS</h2>
+        <h2>LIFE DRAWINGS <span class="sec-tag">9 PIECES</span></h2>
       </div>
 
       <Gallery :images="images" :columns="3" />
@@ -32,13 +32,19 @@ const images = [
       filter: "brightness(1.0) contrast(1.03) saturate(0.7)",
     },
     {
+      file: "/images/life/IMG_8561.jpg",
+      width: 2490,
+      height: 2045,
+      filter: "brightness(1.0) contrast(1.03) saturate(0.7)",
+    },
+  ],
+  [
+    {
       file: "/images/life/IMG_8982.jpg",
       width: 2268,
       height: 2142,
       filter: "brightness(1.0) contrast(1.02) saturate(0.7)",
     },
-  ],
-  [
     {
       file: "/images/life/IMG_8653.JPG",
       width: 2856,

@@ -4,7 +4,7 @@
     <section class="sketch-section">
       <div class="sketch-card">
         <div class="dc-intro-grid">
-          <div>
+          <div class="dc-about">
             <h3>ABOUT THE SHOW</h3>
             <p>
               Dream Catchers is an animated series that follows Star and TV, who
@@ -16,8 +16,19 @@
               We've finished making 6 episodes for Season 1, and are currently
               developing 7 more for Season 2 (set to release mid-2027)!
             </p>
+          </div>
 
-            <h3 style="margin-top: 24px">MY ROLE</h3>
+          <div class="dc-poster-frame">
+            <ModalImage
+              small="/images/dreamcatchers-banner.jpg"
+              large="/images/dreamcatchers-banner.jpg"
+              caption="Dream Catchers"
+              width="100%"
+            />
+          </div>
+
+          <div class="dc-role-block">
+            <h3>MY ROLE</h3>
             <p>I'm a showrunner, producer, animator, and voice actor!</p>
             <p style="margin-bottom: 0">
               My friend, Val Yu, and I started this show in our first year at
@@ -45,15 +56,6 @@
                 THE OFFICIAL ANIMATION GUIDE ↗
               </a>
             </div>
-          </div>
-
-          <div class="dc-poster-frame">
-            <ModalImage
-              small="/images/dreamcatchers-banner.jpg"
-              large="/images/dreamcatchers-banner.jpg"
-              caption="Dream Catchers"
-              width="100%"
-            />
           </div>
         </div>
       </div>
