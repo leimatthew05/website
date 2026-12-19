@@ -2,10 +2,10 @@
   <Layout page-title="LIFE DRAWING">
     <section class="sketch-section">
       <div class="sec-bar">
-        <h2>SKETCHBOOK STUDIES <span class="sec-tag">8 STUDIES</span></h2>
+        <h2>LIFE DRAWINGS</h2>
       </div>
 
-      <Gallery :images="images" :columns="4" />
+      <Gallery :images="images" :columns="3" />
     </section>
 
     <Contacts />

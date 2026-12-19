@@ -17,7 +17,7 @@
             LIFE DRAWINGS ★
           </RouterLink>
           <a
-            href="https://drive.google.com/file/d/16vx5Ypwd-A0e9iCWvx9J-YOMdUfDr-mk/view?usp=sharing"
+            href="/lei-matthew-resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             class="brut-btn yellow"
@@ -45,20 +45,29 @@
           :key="deck.src"
           class="board-card"
         >
-          <div>
+          <div class="board-card-header">
             <div class="board-card-title">
               #{{ deck.num }} · {{ deck.title }}
             </div>
-            <div class="board-frame">
-              <iframe
-                class="speakerdeck-iframe"
-                frameborder="0"
-                :src="deck.src"
-                :title="deck.title"
-                allowfullscreen
-                data-ratio="1.78343949044586"
-              />
-            </div>
+            <button
+              type="button"
+              class="brut-btn yellow"
+              style="margin: 0; font-size: 22px; padding: 3px 14px"
+              @click="openDeck(deck)"
+            >
+              ⛶ BIGGER SCREEN
+            </button>
+          </div>
+
+          <div class="board-frame">
+            <iframe
+              class="speakerdeck-iframe"
+              frameborder="0"
+              :src="deck.src"
+              :title="deck.title"
+              allowfullscreen
+              data-ratio="1.78343949044586"
+            />
           </div>
 
           <div class="board-art">
@@ -74,14 +83,34 @@
     </section>
 
     <Contacts />
+
+    <DeckModal
+      :src="activeDeck.src"
+      :title="activeDeck.title"
+      @close="closeDeck"
+    />
   </Layout>
 </template>
 
 <script setup>
+import { reactive } from "vue";
 import { RouterLink } from "vue-router";
 import Layout from "../components/Layout.vue";
 import Contacts from "../components/Contacts.vue";
+import DeckModal from "../components/DeckModal.vue";
 import ModalImage from "../lightbox-components/ModalImage.vue";
+
+const activeDeck = reactive({ src: "", title: "" });
+
+function openDeck(deck) {
+  activeDeck.src = deck.src;
+  activeDeck.title = `#${deck.num} · ${deck.title}`;
+}
+
+function closeDeck() {
+  activeDeck.src = "";
+  activeDeck.title = "";
+}
 
 const speakerDecks = [
   {

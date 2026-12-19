@@ -57,7 +57,7 @@
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
 
 const quotes = [
-  "loading... gimme your snails!",
+  "GIMME YOUR SNAILS!",
   "still crawling...",
   "calarts 4th yr · dream catchers!",
   "click any drawing to zoom!",

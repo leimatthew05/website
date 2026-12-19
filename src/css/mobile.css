@@ -23,7 +23,8 @@
   }
 
   .board-frame iframe {
-    height: 280px;
+    min-height: 240px;
+    height: 100%;
   }
 
   .tape-grid,

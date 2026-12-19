@@ -24,6 +24,7 @@ html {
 }
 
 body {
+  position: relative;
   margin: 0;
   min-height: 100%;
   font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
@@ -31,11 +32,48 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background-color: var(--mint) !important;
+  background-image: conic-gradient(
+    #d4f7cb 90deg,
+    transparent 90deg 180deg,
+    #d4f7cb 180deg 270deg,
+    transparent 270deg
+  );
+  background-size: 48px 48px;
+  background-position: top center;
+  padding-bottom: 58px;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: clamp(360px, 68vw, 980px);
+  background-color: var(--mint);
   background-image: url("/images/paper.png");
   background-repeat: no-repeat;
   background-position: top center;
   background-size: 100% auto;
-  padding-bottom: 58px;
+  pointer-events: none;
+  z-index: 0;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 48%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 48%,
+    transparent 100%
+  );
+}
+
+#app {
+  position: relative;
+  z-index: 1;
 }
 
 a {
@@ -355,17 +393,24 @@ img {
   box-shadow: 6px 6px 0 var(--ink);
   border-radius: 18px;
   padding: 24px;
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.board-card-header {
+  display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 .board-card-title {
   font-family: "VT323", monospace;
-  font-size: 34px;
+  font-size: 36px;
   color: var(--teal);
-  margin-bottom: 10px;
+  margin: 0;
   line-height: 1;
 }
 
@@ -374,11 +419,14 @@ img {
   border-radius: 12px;
   overflow: hidden;
   background: #000;
+  aspect-ratio: 16 / 9;
+  width: 100%;
 }
 
 .board-frame iframe {
   width: 100%;
-  height: 390px;
+  height: 100%;
+  min-height: 520px;
   border: 0;
   display: block;
 }
@@ -387,9 +435,12 @@ img {
   background: #fff;
   border: 2.5px solid var(--ink);
   border-radius: 12px;
-  padding: 10px;
+  padding: 12px;
   cursor: zoom-in;
   transition: transform 0.16s ease;
+  max-width: 720px;
+  width: 100%;
+  margin: 0 auto;
 }
 
 .board-art:hover {

@@ -1,0 +1,5 @@
+# Repository Workflow Rules
+
+- **Deploy on `"approve"`**: When making changes in this repository, preview and verify changes locally first without pushing or deploying. Once the user says **`approve`**, commit the changes, push to GitHub (`origin/master`), and deploy live to Firebase Hosting (`matthewlei.com` / `matthewlei.web.app`) using Node `>= 20` (`PATH="$HOME/.local/node/bin:$PATH" npm run deploy`).
+- **Hosting & Stack**: This site is a Vue 3 + Vite + Vue Router app hosted on Firebase Hosting (project `matthewlei`). Do not push to `gh-pages` or re-enable GitHub Pages.
+- **Markdown Resume Workflow**: The canonical resume source lives at `resume/resume.md` (styled by `resume/resume.css`). Whenever the user asks to update their resume, edit `resume/resume.md`, regenerate the single-page PDF with `PATH="$HOME/.local/node/bin:$PATH" npm run resume:build` (outputs to `public/lei-matthew-resume.pdf`), visually inspect the rendered PDF to ensure it fits cleanly on 1 page, and wait for `"approve"` before committing, pushing, and deploying.

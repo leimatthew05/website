@@ -21,7 +21,7 @@
         <div>
           <a
             class="brut-btn"
-            href="https://drive.google.com/file/d/16vx5Ypwd-A0e9iCWvx9J-YOMdUfDr-mk/view?usp=sharing"
+            href="/lei-matthew-resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
           >

@@ -8,8 +8,9 @@
     "start": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "deploy": "vite build && npx -y firebase-tools@latest deploy --only hosting",
-    "deploy:preview": "vite build && npx -y firebase-tools@latest hosting:channel:deploy preview"
+    "resume:build": "node scripts/build-resume.mjs",
+    "deploy": "npm run resume:build && vite build && npx -y firebase-tools@latest deploy --only hosting",
+    "deploy:preview": "npm run resume:build && vite build && npx -y firebase-tools@latest hosting:channel:deploy preview"
   },
   "dependencies": {
     "vue": "^3.5.13",

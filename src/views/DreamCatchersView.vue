@@ -108,6 +108,14 @@
     <section class="sketch-section">
       <div class="sec-bar">
         <h2>STORYBOARDS <span class="sec-tag">DECK</span></h2>
+        <button
+          type="button"
+          class="brut-btn yellow"
+          style="margin: 0; font-size: 22px; padding: 3px 14px"
+          @click="deckOpen = true"
+        >
+          ⛶ BIGGER SCREEN
+        </button>
       </div>
       <div class="sketch-card" style="padding: 18px">
         <div class="board-frame">
@@ -117,7 +125,6 @@
             src="https://speakerdeck.com/player/72ede410c1344835a94f3b17ff5d43a7"
             title="Dream Catchers Presentation"
             allowfullscreen
-            style="height: 520px"
             data-ratio="1.78343949044586"
           />
         </div>
@@ -182,14 +189,23 @@
       :title="activeVideo.title"
       @close="closeVideo"
     />
+
+    <DeckModal
+      :src="deckOpen ? 'https://speakerdeck.com/player/72ede410c1344835a94f3b17ff5d43a7' : ''"
+      title="DREAM CATCHERS STORYBOARDS"
+      @close="deckOpen = false"
+    />
   </Layout>
 </template>
 
 <script setup>
-import { reactive } from "vue";
+import { reactive, ref } from "vue";
 import Layout from "../components/Layout.vue";
 import Gallery from "../components/Gallery.vue";
 import VideoModal from "../components/VideoModal.vue";
+import DeckModal from "../components/DeckModal.vue";
+
+const deckOpen = ref(false);
 
 const activeVideo = reactive({ embed: "", title: "" });
 
